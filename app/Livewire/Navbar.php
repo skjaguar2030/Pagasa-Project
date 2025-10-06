@@ -25,7 +25,13 @@ class Navbar extends Component
         [
             'key' => 'services',
             'label' => 'Services',
-            'url' => '/services',
+            'url' => '/services-employer',
+            'icon' => 'briefcase'
+        ],
+        [
+            'key' => 'services',
+            'label' => 'Services',
+            'url' => '/services-individual',
             'icon' => 'briefcase'
         ],
         [
@@ -40,11 +46,6 @@ class Navbar extends Component
     {
         $this->activeItem = $item;
         $this->emit('navItemChanged', $item);
-    }
-
-    public function incrementCart()
-    {
-        $this->cartCount++;
     }
 
     public function render()

@@ -1,7 +1,7 @@
 <div>
     <div class="min-h-screen bg-gray-50">
-        <livewire:aler-ticker />
-        <livewire:navbar /> 
+    <livewire:aler-ticker />
+    <livewire:navbar /> 
     <!-- Hero Section with Questions -->
     <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mx-auto">
@@ -44,31 +44,43 @@
         <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
             <div class="max-w-7xl mx-auto">
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
-                    @foreach($statistics as $stat)
-                        <div class="text-center" x-data="{ inView: false }" x-intersect="inView = true">
-                            <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4"
-                                x-transition:enter="transition ease-out duration-500"
-                                x-transition:enter-start="opacity-0 transform scale-50"
-                                x-transition:enter-end="opacity-100 transform scale-100">
-                                @if($stat['icon'] === 'location')
-                                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                                    </svg>
-                                @elseif($stat['icon'] === 'calendar')
-                                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-                                    </svg>
-                                @else
-                                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                                    </svg>
-                                @endif
-                            </div>
-                            <div class="text-3xl font-bold text-blue-600 mb-2">{{ $stat['number'] }}</div>
-                            <div class="text-sm text-gray-600">{{ $stat['label'] }}</div>
+                    <div class="text-center" x-data="{ inView: false }" x-intersect="inView = true">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4"
+                            x-transition:enter="transition ease-out duration-500"
+                            x-transition:enter-start="opacity-0 transform scale-50"
+                            x-transition:enter-end="opacity-100 transform scale-100">
+                            <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
                         </div>
-                    @endforeach
+                        <div class="text-3xl font-bold text-blue-600 mb-2">170</div> 
+                        <div class="text-sm text-gray-600">Weather Stations Nationwide</div>
+                    </div>
+                    <div class="text-center" x-data="{ inView: false }" x-intersect="inView = true">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4"
+                            x-transition:enter="transition ease-out duration-500"
+                            x-transition:enter-start="opacity-0 transform scale-50"
+                            x-transition:enter-end="opacity-100 transform scale-100">
+                            <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <div class="text-3xl font-bold text-blue-600 mb-2">25</div> 
+                        <div class="text-sm text-gray-600">Years of Service</div>
+                    </div>
+                    <div class="text-center" x-data="{ inView: false }" x-intersect="inView = true">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4"
+                            x-transition:enter="transition ease-out duration-500"
+                            x-transition:enter-start="opacity-0 transform scale-50"
+                            x-transition:enter-end="opacity-100 transform scale-100">
+                            <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="text-3xl font-bold text-blue-600 mb-2">24/7</div> 
+                        <div class="text-sm text-gray-600">Round-the-Clock Monitoring</div>
+                    </div>
                 </div>
             </div>
         </div>

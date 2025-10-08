@@ -4,7 +4,7 @@
             <div class="flex justify-between items-center h-16">
                 <div class="flex items-center">
                     <div class="flex-shrink-0 flex items-center">
-                        <span class="ml-2 text-3xl font-bold text-sky-500">Pagasa</span>
+                        <span class="text-3xl font-bold text-sky-500">Pagasa</span>
                     </div>
                 </div>
 
@@ -33,16 +33,41 @@
                             <span>About</span>
                         </a>
 
-                        <a href="{{route('about')}}" 
-                            wire:navigate  
-                            class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600">
-                            <div class="pt-[3px]">
-                                <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        <div x-data="{ openServices: false }" class="relative">
+                            <button @click="openServices = !openServices"
+                                class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600 items-center">
+                                <div class="pt-[3px]">
+                                    <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                                    </svg>
+                                </div>
+                                <span>Services</span>
+                                <svg class="size-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
+                            </button>
+                            <div x-show="openServices"
+                                @click.away="openServices = false"
+                                x-transition:enter="transition ease-out duration-150"
+                                x-transition:enter-start="opacity-0 scale-95"
+                                x-transition:enter-end="opacity-100 scale-100"
+                                x-transition:leave="transition ease-in duration-100"
+                                x-transition:leave-start="opacity-100 scale-100"
+                                x-transition:leave-end="opacity-0 scale-95"
+                                class="absolute left-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-50"
+                                style="display: none;">
+                                <a href="{{ route('employer-page') }}"
+                                    wire:navigate
+                                    class="block px-4 py-2 text-gray-700 hover:bg-blue-100 rounded-t-lg transition">
+                                    Employer
+                                </a>
+                                <a href="{{ route('individual-page') }}"
+                                    wire:navigate
+                                    class="block px-4 py-2 text-gray-700 hover:bg-blue-100 rounded-b-lg transition">
+                                    Individual
+                                </a>
                             </div>
-                            <span>Services</span>
-                        </a>
+                        </div>
                         
                         <div x-show="tooltip" 
                                 x-transition:enter="transition ease-out duration-200"
@@ -119,26 +144,41 @@
                     </div>
                     <span>About</span>
                 </a>
-                <a href="{{route('about')}}" 
-                    wire:navigate  
-                    class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600">
-                    <div class="pt-[3px]">
-                        <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                <div x-data="{ openServices: false }" class="relative">
+                    <button @click="openServices = !openServices"
+                        class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600 items-center">
+                        <div class="pt-[3px]">
+                            <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                            </svg>
+                        </div>
+                        <span>Services</span>
+                        <svg class="size-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                         </svg>
+                    </button>
+                    <div x-show="openServices"
+                        @click.away="openServices = false"
+                        x-transition:enter="transition ease-out duration-150"
+                        x-transition:enter-start="opacity-0 scale-95"
+                        x-transition:enter-end="opacity-100 scale-100"
+                        x-transition:leave="transition ease-in duration-100"
+                        x-transition:leave-start="opacity-100 scale-100"
+                        x-transition:leave-end="opacity-0 scale-95"
+                        class="absolute left-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-50"
+                        style="display: none;">
+                        <a href="{{ route('employer-page') }}"
+                            wire:navigate
+                            class="block px-4 py-2 text-gray-700 hover:bg-blue-100 rounded-t-lg transition">
+                            Employer
+                        </a>
+                        <a href="{{ route('individual-page') }}"
+                            wire:navigate
+                            class="block px-4 py-2 text-gray-700 hover:bg-blue-100 rounded-b-lg transition">
+                            Individual
+                        </a>
                     </div>
-                    <span>Services</span>
-                </a>
-                <a href="{{route('contact')}}" 
-                    wire:navigate 
-                    class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600">
-                    <div class="pt-[3px]">
-                        <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-                        </svg>
-                    </div>
-                    <span>Contact</span>
-                </a>
+                </div>
             </div>
         </div>
         <!-- Notification Toast -->

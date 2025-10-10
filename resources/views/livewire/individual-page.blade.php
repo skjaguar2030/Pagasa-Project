@@ -5,7 +5,7 @@
   <div class="md:h-screen relative overflow-hidden" style="background-image: url('{{ asset('images/services-page/individual-page-bg.jpg') }}'); background-size: cover; background-position: center;">
     <div class="absolute inset-0 pointer-events-none"></div>
     <div class="relative w-full">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="px-4 md:px-10 2xl:px-64 py-20">
         <div class="flex flex-col lg:flex-row items-center justify-between">
           {{-- Left Content --}}
           <div class="lg:w-1/2 mb-12 lg:mb-0">

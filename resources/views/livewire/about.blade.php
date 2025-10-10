@@ -3,38 +3,36 @@
     <livewire:aler-ticker />
     <livewire:navbar /> 
     <!-- Hero Section with Questions -->
-    <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-4xl mx-auto">
+    <div class="bg-white py-16 px-4 px-6 md:px-10 2xl:px-64">
+        {{-- <div class="max-w-4xl mx-auto"> --}}
             <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-8 leading-tight">
                 When it comes to selecting an immigration partner, what traits do you look for?
-                <span class="text-blue-600">
+                <span class="text-sky-500">
                     Unparalleled knowledge and experience? An innovative spirit? A worldwide footprint? An unrelenting commitment to compliance? 
                 </span>
             </h1>
             <p class="text-2xl font-semibold text-gray-800">
                 The answer is: "all of the above"!
             </p>
-        </div>
+        {{-- </div> --}}
     </div>
 
         <!-- About Us Section -->
-        <div class="bg-gray-50 py-16 px-4 sm:px-6 lg:px-8">
-            <div class="max-w-4xl mx-auto">
+        <div class="bg-gray-50 py-16 px-6 md:px-10 2xl:px-64">
                 <h2 class="text-3xl font-bold text-gray-900 mb-8">ABOUT US</h2>
                 
                 <div class="space-y-6 text-gray-700 leading-relaxed">
                     <p>
-                        <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold">At PAGASA</a>, we are a team of more than 
-                        <span class="text-blue-600 font-semibold">6,000 immigration-focused professionals and staff spanning more than 60 offices worldwide.</span> spanning more 
-                        than <span class="text-blue-600 font-semibold">80 offices nationwide</span>. Immigration has been our sole focus
-                        <span class="text-blue-600 font-semibold">over 75 years</span>, and today we offer support in more than 170 countries. We are problem-solvers, innovators and established thought leaders in immigration—and our firm is recognized year after year by Chambers, Best Lawyers and Who’s Who. We contribute to conferences and seminars around the world, gather vast amounts of immigration data and leverage it for clients, author respected publications, and never stop working to design the future of our industry. As immigration around the world becomes more and more complex, we rely on many of our professionals’ years of experience working in government agencies and in-house corporate immigration departments to advance world-class, compliant immigration solutions.
+                        <a href="#" class="text-sky-500 hover:text-blue-700 font-semibold">At PAGASA</a>, we are a team of more than 
+                        <span class="text-sky-500 font-semibold">6,000 immigration-focused professionals and staff spanning more than 60 offices worldwide.</span> spanning more 
+                        than <span class="text-sky-500 font-semibold">80 offices nationwide</span>. Immigration has been our sole focus
+                        <span class="text-sky-500 font-semibold">over 75 years</span>, and today we offer support in more than 170 countries. We are problem-solvers, innovators and established thought leaders in immigration—and our firm is recognized year after year by Chambers, Best Lawyers and Who’s Who. We contribute to conferences and seminars around the world, gather vast amounts of immigration data and leverage it for clients, author respected publications, and never stop working to design the future of our industry. As immigration around the world becomes more and more complex, we rely on many of our professionals’ years of experience working in government agencies and in-house corporate immigration departments to advance world-class, compliant immigration solutions.
                     </p>
 
                     <p>
                         No matter where you are, where you’re headed or how your immigration needs evolve over time, there is a place for you as a Pagasa client. Whether you’re interested in immigration-related strategic planning, efficiency, quality management, compliance, government relations, reporting, or case management and processing, you can trust Fragomen as your strategic immigration partner.
                     </p>
                 </div>
-            </div>
         </div>
 
         <!-- Mission and Core Values Section with Image Slider -->
@@ -86,7 +84,7 @@
         </div>
 
         <!-- History Section -->
-        <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
+        <div class="bg-white py-16 px-6 md:px-10 2xl:px-64">
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-3xl font-bold text-gray-900 mb-8">OUR HISTORY</h2>
                 
@@ -151,7 +149,7 @@
         </div>
 
         <!-- Call to Action -->
-        <div class="bg-sky-500 py-16 px-4 sm:px-6 lg:px-8">
+        <div class="bg-sky-500 py-16 px-6 md:px-10 2xl:px-64">
             <div class="max-w-4xl mx-auto text-center">
                 <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
                     Ready to partner with PAGASA?

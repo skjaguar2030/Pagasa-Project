@@ -13,7 +13,7 @@
 
                         <a href="{{route('home')}}" 
                             wire:navigate 
-                            class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600">
+                            class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-sky-500 text-gray-600 hover:text-white">
                             <div class="pt-[3px]">
                                 <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
@@ -24,7 +24,7 @@
 
                         <a href="{{route('about')}}" 
                             wire:navigate  
-                            class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600">
+                            class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-sky-500 text-gray-600 hover:text-white">
                             <div class="pt-[3px]">
                                 <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
@@ -35,13 +35,13 @@
 
                         <div x-data="{ openServices: false }" class="relative">
                             <button @click="openServices = !openServices"
-                                class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600 items-center">
-                                <div class="pt-[3px]">
+                                class="px-4 py-1 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-sky-500 text-gray-600 hover:text-white items-center">
+                                <div class="pt-[4px]">
                                     <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                                     </svg>
                                 </div>
-                                <span>Services</span>
+                                <span class="pt-1">Services</span>
                                 <svg class="size-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
@@ -86,14 +86,14 @@
                 <!-- Right side items -->
                 <div class="hidden md:flex items-center space-x-4">
                     <div class="hidden md:flex items-center space-x-4">
-                        <a href="#" class="px-4 py-3 rounded-full text-sm font-medium transition-all space-x-2 text-white bg-gradient-to-r from-sky-500 to-blue-700 shadow-sm hover:bg-gray-50 duration-200 flex gap-2">
-                            <div>
-                                <svg class="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <a href="{{ route('contact') }}" class="px-3 py-2 border-2 border-sky-500 text-white font-bold rounded-lg bg-gradient-to-r from-sky-500 to-blue-700 shadow-sm hover:bg-none hover:text-sky-500 duration-200 hover:border-sky-600 hover:bg-sky-50 transition-all duration-200 flex gap-2">
+                            <div class="pt-[3px]">
+                                <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                                 </svg>
                             </div>
                             <span>
-                                Contact Us
+                                CONTACT US
                             </span>
                         </a>
                     </div>
@@ -113,6 +113,7 @@
                 </div>
             </div>
         </div>
+        
         <!-- Mobile Navigation Menu -->
         <div x-show="mobileOpen" 
             x-transition:enter="transition ease-out duration-200"
@@ -149,7 +150,7 @@
                         class="px-4 py-2 rounded-lg text-md font-medium transition-all duration-200 flex gap-1 bg-transparent hover:bg-blue-100 text-gray-600 items-center">
                         <div class="pt-[3px]">
                             <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                             </svg>
                         </div>
                         <span>Services</span>
@@ -212,6 +213,7 @@
             </div>
         </div>
     </nav>
+
     <!-- Wire listener for navigation changes -->
     <script>
         document.addEventListener('livewire:load', function () {

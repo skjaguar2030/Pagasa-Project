@@ -13,7 +13,7 @@
 
         <!-- Main Content Column -->
         <div class="col-span-1 md:col-span-4">
-          <div class="flex flex-col justify-between h-full">
+          <div class="flex flex-col justify-between h-full border-b border-gray-300 pb-2">
             <div class="">
               <h5 class="text-xl font-bold text-black leading-tight">
                 Navigating Immigration Under the Second Trump Administration
@@ -43,7 +43,7 @@
 
         <!-- Main Content Column -->
         <div class="col-span-1 md:col-span-4">
-          <div class="flex flex-col justify-between h-full">
+          <div class="flex flex-col justify-between h-full border-b border-gray-300 pb-2">
             <div class="">
               <h5 class="text-xl font-bold text-black leading-tight">
                 Navigating Immigration Under the Second Trump Administration
@@ -75,7 +75,7 @@
 
         <!-- Main Content Column -->
         <div class="col-span-1 md:col-span-4">
-          <div class="flex flex-col justify-between h-full">
+          <div class="flex flex-col justify-between h-full border-b border-gray-300 pb-2">
             <div class="">
               <h5 class="text-xl font-bold text-black leading-tight">
                 Navigating Immigration Under the Second Trump Administration
@@ -106,7 +106,7 @@
 
         <!-- Main Content Column -->
         <div class="col-span-1 md:col-span-4">
-          <div class="flex flex-col justify-between h-full">
+          <div class="flex flex-col justify-between h-full border-b border-gray-300 pb-2">
             <div class="">
               <h5 class="text-xl font-bold text-black leading-tight">
                 Navigating Immigration Under the Second Trump Administration
@@ -136,7 +136,7 @@
 
         <!-- Main Content Column -->
         <div class="col-span-1 md:col-span-4">
-          <div class="flex flex-col justify-between h-full">
+          <div class="flex flex-col justify-between h-full border-b border-gray-300 pb-2">
             <div class="">
               <h5 class="text-xl font-bold text-black leading-tight">
                 Navigating Immigration Under the Second Trump Administration
